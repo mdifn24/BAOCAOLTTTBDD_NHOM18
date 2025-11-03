@@ -1,0 +1,9 @@
+[dotenv@17.2.3] injecting env (5) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+Loaded api/cart_orders routes
+Setting keep-alive timer to prevent process exit during debugging
+Loaded order_actions API module
+Server đang chạy tại http://localhost:3000
+Đang lắng nghe các yêu cầu...
+Synchronized user_roles from users.role_id for 4 users
+Received SIGINT, exiting
+Process exiting with code 0

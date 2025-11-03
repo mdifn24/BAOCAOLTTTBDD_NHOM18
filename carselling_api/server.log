@@ -1,0 +1,192 @@
+[dotenv@17.2.3] injecting env (5) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+Loaded api/cart_orders routes
+Setting keep-alive timer to prevent process exit during debugging
+Server đang chạy tại http://localhost:3000
+Đang lắng nghe các yêu cầu...
+Synchronized user_roles from users.role_id for 2[REQ] GET /api/admin/users/1/sales - headers: [ 'user-agent', 'host', 'connection' ]
+DEBUG: sales table missing, returning empty list for user sales
+[REQ] GET /api/admin/users/2/sales - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+DEBUG: sales table missing, returning empty list for user sales
+[REQ] GET /api/admin/mock/users/2/sales - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+[REQ] GET /api/admin/users/3/sales - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+DEBUG: sales table missing, returning empty list for user sales
+[REQ] GET /api/admin/mock/users/3/sales - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+[REQ] GET /api/admin/users/2/sales - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+DEBUG: sales table missing, returning empty list for user sales
+[REQ] GET /api/admin/mock/users/2/sales - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+[REQ] POST /api/auth/login - headers: [
+  'user-agent',
+  'content-type',
+  'accept',
+  'accept-encoding',
+  'content-length',
+  'host'
+]
+Login - user.role_id = null fetched roles = []
+[REQ] GET /api/cars - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+Đã nhận được yêu cầu đến /api/cars với make: không có, keyword: không có
+Đang thực thi truy vấn: 
+            SELECT 
+                c.id, c.title, c.price, c.year, c.mileage,
+                mk.name AS make, md.name AS model,
+                (SELECT image_url FROM car_images WHERE car_id = c.id AND is_thumbnail = TRUE LIMIT 1) AS thumbnail_url
+            FROM cars c
+            JOIN makes mk ON c.make_id = mk.id
+            JOIN models md ON c.model_id = md.id
+         WHERE (c.status = 'available' OR c.status = 'pending_approval') ORDER BY c.created_at DESC; []
+Truy vấn CSDL thành công, đã trả về dữ liệu.
+[REQ] GET /api/cart - headers: [ 'user-agent', 'accept-encoding', 'authorization', 'host' ]
+Incoming GET /api/cart; req.user= {
+  id: 2,
+  username: 'user1',
+  roles: [],
+  iat: 1760680741,
+  exp: 1763272741
+}
+[REQ] GET /api/orders - headers: [ 'user-agent', 'accept-encoding', 'authorization', 'host' ]
+Incoming GET /api/orders; req.user= {
+  id: 2,
+  username: 'user1',
+  roles: [],
+  iat: 1760680741,
+  exp: 1763272741
+}
+[REQ] POST /api/cart - headers: [
+  'user-agent',
+  'content-type',
+  'accept-encoding',
+  'content-length',
+  'authorization',
+  'host'
+]
+Incoming POST /api/cart; req.user= {
+  id: 2,
+  username: 'user1',
+  roles: [],
+  iat: 1760680741,
+  exp: 1763272741
+} body= { car_id: 6 }
+Inserted cart_items id= 31 for user= 2 car= 6
+[REQ] GET /api/cart - headers: [ 'user-agent', 'accept-encoding', 'authorization', 'host' ]
+Incoming GET /api/cart; req.user= {
+  id: 2,
+  username: 'user1',
+  roles: [],
+  iat: 1760680741,
+  exp: 1763272741
+}
+[REQ] GET /api/cart - headers: [ 'user-agent', 'accept-encoding', 'authorization', 'host' ]
+Incoming GET /api/cart; req.user= {
+  id: 2,
+  username: 'user1',
+  roles: [],
+  iat: 1760680741,
+  exp: 1763272741
+}
+[REQ] POST /api/payment/qr - headers: [
+  'user-agent',
+  'content-type',
+  'accept-encoding',
+  'content-length',
+  'authorization',
+  'host'
+]
+Incoming POST /api/payment/qr; req.user= {
+  id: 2,
+  username: 'user1',
+  roles: [],
+  iat: 1760680741,
+  exp: 1763272741
+} body= { amount: 5000000000 }
+[REQ] POST /api/orders - headers: [
+  'user-agent',
+  'content-type',
+  'accept-encoding',
+  'content-length',
+  'authorization',
+  'host'
+]
+Incoming POST /api/orders; req.user= {
+  id: 2,
+  username: 'user1',
+  roles: [],
+  iat: 1760680741,
+  exp: 1763272741
+} body= {
+  cart_item_ids: [ 31 ],
+  payment_method: 'TRANSFER',
+  qr_code: 'https://img.vietqr.io/image/970436-0123456789-compact2.png?amount=5000000000&addInfo=CAR1760680764976&accountName=NGUYEN VAN A',
+  buyer_info: { name: 'đd', phone: 'dddd', address: 'ddd' }
+}
+[REQ] GET /api/cart - headers: [ 'user-agent', 'accept-encoding', 'authorization', 'host' ]
+Incoming GET /api/cart; req.user= {
+  id: 2,
+  username: 'user1',
+  roles: [],
+  iat: 1760680741,
+  exp: 1763272741
+}
+[REQ] GET /api/orders - headers: [ 'user-agent', 'accept-encoding', 'authorization', 'host' ]
+Incoming GET /api/orders; req.user= {
+  id: 2,
+  username: 'user1',
+  roles: [],
+  iat: 1760680741,
+  exp: 1763272741
+}
+[REQ] POST /api/auth/login - headers: [
+  'user-agent',
+  'content-type',
+  'accept',
+  'accept-encoding',
+  'content-length',
+  'host'
+]
+Login - user.role_id = 1 fetched roles = []
+[REQ] GET /api/cars - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+Đã nhận được yêu cầu đến /api/cars với make: không có, keyword: không có
+Đang thực thi truy vấn: 
+            SELECT 
+                c.id, c.title, c.price, c.year, c.mileage,
+                mk.name AS make, md.name AS model,
+                (SELECT image_url FROM car_images WHERE car_id = c.id AND is_thumbnail = TRUE LIMIT 1) AS thumbnail_url
+            FROM cars c
+            JOIN makes mk ON c.make_id = mk.id
+            JOIN models md ON c.model_id = md.id
+         WHERE (c.status = 'available' OR c.status = 'pending_approval') ORDER BY c.created_at DESC; []
+Truy vấn CSDL thành công, đã trả về dữ liệu.
+[REQ] GET /api/orders - headers: [ 'user-agent', 'accept-encoding', 'authorization', 'host' ]
+Incoming GET /api/orders; req.user= {
+  id: 1,
+  username: 'admin',
+  roles: [ 'admin' ],
+  iat: 1760680787,
+  exp: 1763272787
+}
+[REQ] GET /api/support - headers: [ 'user-agent', 'accept-encoding', 'authorization', 'host' ]
+[REQ] GET /api/cars - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+Đã nhận được yêu cầu đến /api/cars với make: không có, keyword: không có
+[REQ] GET /api/admin/makes - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+DEBUG: /api/admin/makes GET called
+[REQ] GET /api/admin/showrooms - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+[REQ] GET /api/admin/users - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+[REQ] GET /api/admin/roles - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+Đang thực thi truy vấn: 
+            SELECT 
+                c.id, c.title, c.price, c.year, c.mileage,
+                mk.name AS make, md.name AS model,
+                (SELECT image_url FROM car_images WHERE car_id = c.id AND is_thumbnail = TRUE LIMIT 1) AS thumbnail_url
+            FROM cars c
+            JOIN makes mk ON c.make_id = mk.id
+            JOIN models md ON c.model_id = md.id
+         WHERE (c.status = 'available' OR c.status = 'pending_approval') ORDER BY c.created_at DESC; []
+DEBUG: Đang truy vấn danh sách user...
+Truy vấn CSDL thành công, đã trả về dữ liệu.
+DEBUG: is_blocked column exists = true
+DEBUG: Kết quả users count = 3
+[REQ] GET /api/admin/users/2/sales - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+DEBUG: sales table missing, returning empty list for user sales
+[REQ] GET /api/admin/mock/users/2/sales - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+[REQ] GET /api/admin/users/3/sales - headers: [ 'user-agent', 'accept-encoding', 'host' ]
+DEBUG: sales table missing, returning empty list for user sales
+[REQ] GET /api/admin/mock/users/3/sales - headers: [ 'user-agent', 'accept-encoding', 'host' ]

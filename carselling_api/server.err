@@ -1,0 +1,85 @@
+Error while fetching roles for user: Error: Unknown column 'r.description' in 'field list'
+    at PromiseConnection.execute (D:\LTDD\banxe\carselling_api\node_modules\mysql2\lib\promise\connection.js:47:22)
+    at D:\LTDD\banxe\carselling_api\server.js:220:53
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sql: '\n' +
+    '                    SELECT r.id, r.name, r.description\n' +
+    '                    FROM roles r\n' +
+    '                    JOIN user_roles ur ON ur.role_id = r.id\n' +
+    '                    WHERE ur.user_id = ?\n' +
+    '                ',
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'r.description' in 'field list'"
+}
+Error while fetching roles for user: Error: Unknown column 'r.description' in 'field list'
+    at PromiseConnection.execute (D:\LTDD\banxe\carselling_api\node_modules\mysql2\lib\promise\connection.js:47:22)
+    at D:\LTDD\banxe\carselling_api\server.js:220:53
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sql: '\n' +
+    '                    SELECT r.id, r.name, r.description\n' +
+    '                    FROM roles r\n' +
+    '                    JOIN user_roles ur ON ur.role_id = r.id\n' +
+    '                    WHERE ur.user_id = ?\n' +
+    '                ',
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'r.description' in 'field list'"
+}
+Lỗi khi lấy roles: Error: Unknown column 'description' in 'field list'
+    at PromiseConnection.execute (D:\LTDD\banxe\carselling_api\node_modules\mysql2\lib\promise\connection.js:47:22)
+    at D:\LTDD\banxe\carselling_api\server.js:505:41
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sql: 'SELECT id, name, description FROM roles ORDER BY id',
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'description' in 'field list'"
+}
+DEBUG: Lỗi khi lấy roles cho user admin: Error: Unknown column 'r.description' in 'field list'
+    at PromiseConnection.execute (D:\LTDD\banxe\carselling_api\node_modules\mysql2\lib\promise\connection.js:47:22)
+    at D:\LTDD\banxe\carselling_api\server.js:752:53
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sql: '\n' +
+    '                    SELECT r.id, r.name, r.description\n' +
+    '                    FROM roles r\n' +
+    '                    JOIN user_roles ur ON ur.role_id = r.id\n' +
+    '                    WHERE ur.user_id = ?\n' +
+    '                ',
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'r.description' in 'field list'"
+}
+DEBUG: Lỗi khi lấy roles cho user user1: Error: Unknown column 'r.description' in 'field list'
+    at PromiseConnection.execute (D:\LTDD\banxe\carselling_api\node_modules\mysql2\lib\promise\connection.js:47:22)
+    at D:\LTDD\banxe\carselling_api\server.js:752:53
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sql: '\n' +
+    '                    SELECT r.id, r.name, r.description\n' +
+    '                    FROM roles r\n' +
+    '                    JOIN user_roles ur ON ur.role_id = r.id\n' +
+    '                    WHERE ur.user_id = ?\n' +
+    '                ',
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'r.description' in 'field list'"
+}
+DEBUG: Lỗi khi lấy roles cho user user2: Error: Unknown column 'r.description' in 'field list'
+    at PromiseConnection.execute (D:\LTDD\banxe\carselling_api\node_modules\mysql2\lib\promise\connection.js:47:22)
+    at D:\LTDD\banxe\carselling_api\server.js:752:53
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sql: '\n' +
+    '                    SELECT r.id, r.name, r.description\n' +
+    '                    FROM roles r\n' +
+    '                    JOIN user_roles ur ON ur.role_id = r.id\n' +
+    '                    WHERE ur.user_id = ?\n' +
+    '                ',
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'r.description' in 'field list'"
+}
